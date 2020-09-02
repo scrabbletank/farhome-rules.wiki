@@ -16,7 +16,8 @@ Welcome to the wiki. This is pretty much going to be just design principles for 
 - Spells with additional effects or components deal ~1-2 wounds less.
 - Spells that inflict conditions should usually be at least first level.
 - Damage types share a specific Attribute save, only changing when it thematically makes sense.
-  - Fire: Strength
+  - Fire: Defense
+  - Force: Strength
   - Lightning: Dexterity
   - Cold, Death, Poison: Stamina
   - Psychic: Intelligence
